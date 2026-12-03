@@ -1,0 +1,845 @@
+{
+ "suite": "spatial",
+ "items": [
+  {
+   "path": "spatial/pair00_0.png",
+   "pair": 0,
+   "axis": "h",
+   "relation": "left of",
+   "obj1": [
+    "green",
+    "circle"
+   ],
+   "obj2": [
+    "blue",
+    "crescent"
+   ]
+  },
+  {
+   "path": "spatial/pair00_1.png",
+   "pair": 0,
+   "axis": "h",
+   "relation": "right of",
+   "obj1": [
+    "green",
+    "circle"
+   ],
+   "obj2": [
+    "blue",
+    "crescent"
+   ]
+  },
+  {
+   "path": "spatial/pair01_0.png",
+   "pair": 1,
+   "axis": "v",
+   "relation": "above",
+   "obj1": [
+    "purple",
+    "cross"
+   ],
+   "obj2": [
+    "orange",
+    "crescent"
+   ]
+  },
+  {
+   "path": "spatial/pair01_1.png",
+   "pair": 1,
+   "axis": "v",
+   "relation": "below",
+   "obj1": [
+    "purple",
+    "cross"
+   ],
+   "obj2": [
+    "orange",
+    "crescent"
+   ]
+  },
+  {
+   "path": "spatial/pair02_0.png",
+   "pair": 2,
+   "axis": "h",
+   "relation": "left of",
+   "obj1": [
+    "blue",
+    "triangle"
+   ],
+   "obj2": [
+    "green",
+    "hexagon"
+   ]
+  },
+  {
+   "path": "spatial/pair02_1.png",
+   "pair": 2,
+   "axis": "h",
+   "relation": "right of",
+   "obj1": [
+    "blue",
+    "triangle"
+   ],
+   "obj2": [
+    "green",
+    "hexagon"
+   ]
+  },
+  {
+   "path": "spatial/pair03_0.png",
+   "pair": 3,
+   "axis": "v",
+   "relation": "above",
+   "obj1": [
+    "pink",
+    "triangle"
+   ],
+   "obj2": [
+    "purple",
+    "star"
+   ]
+  },
+  {
+   "path": "spatial/pair03_1.png",
+   "pair": 3,
+   "axis": "v",
+   "relation": "below",
+   "obj1": [
+    "pink",
+    "triangle"
+   ],
+   "obj2": [
+    "purple",
+    "star"
+   ]
+  },
+  {
+   "path": "spatial/pair04_0.png",
+   "pair": 4,
+   "axis": "h",
+   "relation": "left of",
+   "obj1": [
+    "black",
+    "crescent"
+   ],
+   "obj2": [
+    "orange",
+    "triangle"
+   ]
+  },
+  {
+   "path": "spatial/pair04_1.png",
+   "pair": 4,
+   "axis": "h",
+   "relation": "right of",
+   "obj1": [
+    "black",
+    "crescent"
+   ],
+   "obj2": [
+    "orange",
+    "triangle"
+   ]
+  },
+  {
+   "path": "spatial/pair05_0.png",
+   "pair": 5,
+   "axis": "v",
+   "relation": "above",
+   "obj1": [
+    "blue",
+    "star"
+   ],
+   "obj2": [
+    "orange",
+    "triangle"
+   ]
+  },
+  {
+   "path": "spatial/pair05_1.png",
+   "pair": 5,
+   "axis": "v",
+   "relation": "below",
+   "obj1": [
+    "blue",
+    "star"
+   ],
+   "obj2": [
+    "orange",
+    "triangle"
+   ]
+  },
+  {
+   "path": "spatial/pair06_0.png",
+   "pair": 6,
+   "axis": "h",
+   "relation": "left of",
+   "obj1": [
+    "yellow",
+    "hexagon"
+   ],
+   "obj2": [
+    "black",
+    "heart"
+   ]
+  },
+  {
+   "path": "spatial/pair06_1.png",
+   "pair": 6,
+   "axis": "h",
+   "relation": "right of",
+   "obj1": [
+    "yellow",
+    "hexagon"
+   ],
+   "obj2": [
+    "black",
+    "heart"
+   ]
+  },
+  {
+   "path": "spatial/pair07_0.png",
+   "pair": 7,
+   "axis": "v",
+   "relation": "above",
+   "obj1": [
+    "yellow",
+    "circle"
+   ],
+   "obj2": [
+    "purple",
+    "triangle"
+   ]
+  },
+  {
+   "path": "spatial/pair07_1.png",
+   "pair": 7,
+   "axis": "v",
+   "relation": "below",
+   "obj1": [
+    "yellow",
+    "circle"
+   ],
+   "obj2": [
+    "purple",
+    "triangle"
+   ]
+  },
+  {
+   "path": "spatial/pair08_0.png",
+   "pair": 8,
+   "axis": "h",
+   "relation": "left of",
+   "obj1": [
+    "purple",
+    "circle"
+   ],
+   "obj2": [
+    "green",
+    "triangle"
+   ]
+  },
+  {
+   "path": "spatial/pair08_1.png",
+   "pair": 8,
+   "axis": "h",
+   "relation": "right of",
+   "obj1": [
+    "purple",
+    "circle"
+   ],
+   "obj2": [
+    "green",
+    "triangle"
+   ]
+  },
+  {
+   "path": "spatial/pair09_0.png",
+   "pair": 9,
+   "axis": "v",
+   "relation": "above",
+   "obj1": [
+    "blue",
+    "triangle"
+   ],
+   "obj2": [
+    "purple",
+    "cross"
+   ]
+  },
+  {
+   "path": "spatial/pair09_1.png",
+   "pair": 9,
+   "axis": "v",
+   "relation": "below",
+   "obj1": [
+    "blue",
+    "triangle"
+   ],
+   "obj2": [
+    "purple",
+    "cross"
+   ]
+  },
+  {
+   "path": "spatial/pair10_0.png",
+   "pair": 10,
+   "axis": "h",
+   "relation": "left of",
+   "obj1": [
+    "purple",
+    "square"
+   ],
+   "obj2": [
+    "yellow",
+    "triangle"
+   ]
+  },
+  {
+   "path": "spatial/pair10_1.png",
+   "pair": 10,
+   "axis": "h",
+   "relation": "right of",
+   "obj1": [
+    "purple",
+    "square"
+   ],
+   "obj2": [
+    "yellow",
+    "triangle"
+   ]
+  },
+  {
+   "path": "spatial/pair11_0.png",
+   "pair": 11,
+   "axis": "v",
+   "relation": "above",
+   "obj1": [
+    "purple",
+    "square"
+   ],
+   "obj2": [
+    "pink",
+    "heart"
+   ]
+  },
+  {
+   "path": "spatial/pair11_1.png",
+   "pair": 11,
+   "axis": "v",
+   "relation": "below",
+   "obj1": [
+    "purple",
+    "square"
+   ],
+   "obj2": [
+    "pink",
+    "heart"
+   ]
+  },
+  {
+   "path": "spatial/pair12_0.png",
+   "pair": 12,
+   "axis": "h",
+   "relation": "left of",
+   "obj1": [
+    "purple",
+    "triangle"
+   ],
+   "obj2": [
+    "blue",
+    "cross"
+   ]
+  },
+  {
+   "path": "spatial/pair12_1.png",
+   "pair": 12,
+   "axis": "h",
+   "relation": "right of",
+   "obj1": [
+    "purple",
+    "triangle"
+   ],
+   "obj2": [
+    "blue",
+    "cross"
+   ]
+  },
+  {
+   "path": "spatial/pair13_0.png",
+   "pair": 13,
+   "axis": "v",
+   "relation": "above",
+   "obj1": [
+    "blue",
+    "triangle"
+   ],
+   "obj2": [
+    "red",
+    "square"
+   ]
+  },
+  {
+   "path": "spatial/pair13_1.png",
+   "pair": 13,
+   "axis": "v",
+   "relation": "below",
+   "obj1": [
+    "blue",
+    "triangle"
+   ],
+   "obj2": [
+    "red",
+    "square"
+   ]
+  },
+  {
+   "path": "spatial/pair14_0.png",
+   "pair": 14,
+   "axis": "h",
+   "relation": "left of",
+   "obj1": [
+    "yellow",
+    "square"
+   ],
+   "obj2": [
+    "orange",
+    "hexagon"
+   ]
+  },
+  {
+   "path": "spatial/pair14_1.png",
+   "pair": 14,
+   "axis": "h",
+   "relation": "right of",
+   "obj1": [
+    "yellow",
+    "square"
+   ],
+   "obj2": [
+    "orange",
+    "hexagon"
+   ]
+  },
+  {
+   "path": "spatial/pair15_0.png",
+   "pair": 15,
+   "axis": "v",
+   "relation": "above",
+   "obj1": [
+    "green",
+    "triangle"
+   ],
+   "obj2": [
+    "black",
+    "circle"
+   ]
+  },
+  {
+   "path": "spatial/pair15_1.png",
+   "pair": 15,
+   "axis": "v",
+   "relation": "below",
+   "obj1": [
+    "green",
+    "triangle"
+   ],
+   "obj2": [
+    "black",
+    "circle"
+   ]
+  },
+  {
+   "path": "spatial/pair16_0.png",
+   "pair": 16,
+   "axis": "h",
+   "relation": "left of",
+   "obj1": [
+    "pink",
+    "crescent"
+   ],
+   "obj2": [
+    "green",
+    "triangle"
+   ]
+  },
+  {
+   "path": "spatial/pair16_1.png",
+   "pair": 16,
+   "axis": "h",
+   "relation": "right of",
+   "obj1": [
+    "pink",
+    "crescent"
+   ],
+   "obj2": [
+    "green",
+    "triangle"
+   ]
+  },
+  {
+   "path": "spatial/pair17_0.png",
+   "pair": 17,
+   "axis": "v",
+   "relation": "above",
+   "obj1": [
+    "black",
+    "square"
+   ],
+   "obj2": [
+    "blue",
+    "heart"
+   ]
+  },
+  {
+   "path": "spatial/pair17_1.png",
+   "pair": 17,
+   "axis": "v",
+   "relation": "below",
+   "obj1": [
+    "black",
+    "square"
+   ],
+   "obj2": [
+    "blue",
+    "heart"
+   ]
+  },
+  {
+   "path": "spatial/pair18_0.png",
+   "pair": 18,
+   "axis": "h",
+   "relation": "left of",
+   "obj1": [
+    "orange",
+    "square"
+   ],
+   "obj2": [
+    "green",
+    "circle"
+   ]
+  },
+  {
+   "path": "spatial/pair18_1.png",
+   "pair": 18,
+   "axis": "h",
+   "relation": "right of",
+   "obj1": [
+    "orange",
+    "square"
+   ],
+   "obj2": [
+    "green",
+    "circle"
+   ]
+  },
+  {
+   "path": "spatial/pair19_0.png",
+   "pair": 19,
+   "axis": "v",
+   "relation": "above",
+   "obj1": [
+    "orange",
+    "circle"
+   ],
+   "obj2": [
+    "purple",
+    "triangle"
+   ]
+  },
+  {
+   "path": "spatial/pair19_1.png",
+   "pair": 19,
+   "axis": "v",
+   "relation": "below",
+   "obj1": [
+    "orange",
+    "circle"
+   ],
+   "obj2": [
+    "purple",
+    "triangle"
+   ]
+  },
+  {
+   "path": "spatial/pair20_0.png",
+   "pair": 20,
+   "axis": "h",
+   "relation": "left of",
+   "obj1": [
+    "green",
+    "heart"
+   ],
+   "obj2": [
+    "blue",
+    "star"
+   ]
+  },
+  {
+   "path": "spatial/pair20_1.png",
+   "pair": 20,
+   "axis": "h",
+   "relation": "right of",
+   "obj1": [
+    "green",
+    "heart"
+   ],
+   "obj2": [
+    "blue",
+    "star"
+   ]
+  },
+  {
+   "path": "spatial/pair21_0.png",
+   "pair": 21,
+   "axis": "v",
+   "relation": "above",
+   "obj1": [
+    "black",
+    "circle"
+   ],
+   "obj2": [
+    "blue",
+    "heart"
+   ]
+  },
+  {
+   "path": "spatial/pair21_1.png",
+   "pair": 21,
+   "axis": "v",
+   "relation": "below",
+   "obj1": [
+    "black",
+    "circle"
+   ],
+   "obj2": [
+    "blue",
+    "heart"
+   ]
+  },
+  {
+   "path": "spatial/pair22_0.png",
+   "pair": 22,
+   "axis": "h",
+   "relation": "left of",
+   "obj1": [
+    "orange",
+    "crescent"
+   ],
+   "obj2": [
+    "yellow",
+    "cross"
+   ]
+  },
+  {
+   "path": "spatial/pair22_1.png",
+   "pair": 22,
+   "axis": "h",
+   "relation": "right of",
+   "obj1": [
+    "orange",
+    "crescent"
+   ],
+   "obj2": [
+    "yellow",
+    "cross"
+   ]
+  },
+  {
+   "path": "spatial/pair23_0.png",
+   "pair": 23,
+   "axis": "v",
+   "relation": "above",
+   "obj1": [
+    "blue",
+    "heart"
+   ],
+   "obj2": [
+    "pink",
+    "square"
+   ]
+  },
+  {
+   "path": "spatial/pair23_1.png",
+   "pair": 23,
+   "axis": "v",
+   "relation": "below",
+   "obj1": [
+    "blue",
+    "heart"
+   ],
+   "obj2": [
+    "pink",
+    "square"
+   ]
+  },
+  {
+   "path": "spatial/pair24_0.png",
+   "pair": 24,
+   "axis": "h",
+   "relation": "left of",
+   "obj1": [
+    "orange",
+    "crescent"
+   ],
+   "obj2": [
+    "red",
+    "square"
+   ]
+  },
+  {
+   "path": "spatial/pair24_1.png",
+   "pair": 24,
+   "axis": "h",
+   "relation": "right of",
+   "obj1": [
+    "orange",
+    "crescent"
+   ],
+   "obj2": [
+    "red",
+    "square"
+   ]
+  },
+  {
+   "path": "spatial/pair25_0.png",
+   "pair": 25,
+   "axis": "v",
+   "relation": "above",
+   "obj1": [
+    "blue",
+    "hexagon"
+   ],
+   "obj2": [
+    "yellow",
+    "square"
+   ]
+  },
+  {
+   "path": "spatial/pair25_1.png",
+   "pair": 25,
+   "axis": "v",
+   "relation": "below",
+   "obj1": [
+    "blue",
+    "hexagon"
+   ],
+   "obj2": [
+    "yellow",
+    "square"
+   ]
+  },
+  {
+   "path": "spatial/pair26_0.png",
+   "pair": 26,
+   "axis": "h",
+   "relation": "left of",
+   "obj1": [
+    "red",
+    "triangle"
+   ],
+   "obj2": [
+    "yellow",
+    "star"
+   ]
+  },
+  {
+   "path": "spatial/pair26_1.png",
+   "pair": 26,
+   "axis": "h",
+   "relation": "right of",
+   "obj1": [
+    "red",
+    "triangle"
+   ],
+   "obj2": [
+    "yellow",
+    "star"
+   ]
+  },
+  {
+   "path": "spatial/pair27_0.png",
+   "pair": 27,
+   "axis": "v",
+   "relation": "above",
+   "obj1": [
+    "yellow",
+    "star"
+   ],
+   "obj2": [
+    "black",
+    "hexagon"
+   ]
+  },
+  {
+   "path": "spatial/pair27_1.png",
+   "pair": 27,
+   "axis": "v",
+   "relation": "below",
+   "obj1": [
+    "yellow",
+    "star"
+   ],
+   "obj2": [
+    "black",
+    "hexagon"
+   ]
+  },
+  {
+   "path": "spatial/pair28_0.png",
+   "pair": 28,
+   "axis": "h",
+   "relation": "left of",
+   "obj1": [
+    "pink",
+    "square"
+   ],
+   "obj2": [
+    "green",
+    "circle"
+   ]
+  },
+  {
+   "path": "spatial/pair28_1.png",
+   "pair": 28,
+   "axis": "h",
+   "relation": "right of",
+   "obj1": [
+    "pink",
+    "square"
+   ],
+   "obj2": [
+    "green",
+    "circle"
+   ]
+  },
+  {
+   "path": "spatial/pair29_0.png",
+   "pair": 29,
+   "axis": "v",
+   "relation": "above",
+   "obj1": [
+    "blue",
+    "crescent"
+   ],
+   "obj2": [
+    "red",
+    "cross"
+   ]
+  },
+  {
+   "path": "spatial/pair29_1.png",
+   "pair": 29,
+   "axis": "v",
+   "relation": "below",
+   "obj1": [
+    "blue",
+    "crescent"
+   ],
+   "obj2": [
+    "red",
+    "cross"
+   ]
+  }
+ ]
+}

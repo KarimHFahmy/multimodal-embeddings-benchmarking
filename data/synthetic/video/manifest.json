@@ -1,0 +1,293 @@
+{
+ "suite": "video",
+ "items": [
+  {
+   "path": "video/left_to_right_0.mp4",
+   "motion": "left to right",
+   "shape": "triangle",
+   "color": "blue"
+  },
+  {
+   "path": "video/left_to_right_1.mp4",
+   "motion": "left to right",
+   "shape": "square",
+   "color": "red"
+  },
+  {
+   "path": "video/left_to_right_2.mp4",
+   "motion": "left to right",
+   "shape": "star",
+   "color": "green"
+  },
+  {
+   "path": "video/left_to_right_3.mp4",
+   "motion": "left to right",
+   "shape": "square",
+   "color": "red"
+  },
+  {
+   "path": "video/left_to_right_4.mp4",
+   "motion": "left to right",
+   "shape": "square",
+   "color": "yellow"
+  },
+  {
+   "path": "video/left_to_right_5.mp4",
+   "motion": "left to right",
+   "shape": "circle",
+   "color": "green"
+  },
+  {
+   "path": "video/left_to_right_6.mp4",
+   "motion": "left to right",
+   "shape": "circle",
+   "color": "red"
+  },
+  {
+   "path": "video/left_to_right_7.mp4",
+   "motion": "left to right",
+   "shape": "square",
+   "color": "green"
+  },
+  {
+   "path": "video/right_to_left_0.mp4",
+   "motion": "right to left",
+   "shape": "square",
+   "color": "green"
+  },
+  {
+   "path": "video/right_to_left_1.mp4",
+   "motion": "right to left",
+   "shape": "square",
+   "color": "yellow"
+  },
+  {
+   "path": "video/right_to_left_2.mp4",
+   "motion": "right to left",
+   "shape": "star",
+   "color": "green"
+  },
+  {
+   "path": "video/right_to_left_3.mp4",
+   "motion": "right to left",
+   "shape": "triangle",
+   "color": "blue"
+  },
+  {
+   "path": "video/right_to_left_4.mp4",
+   "motion": "right to left",
+   "shape": "triangle",
+   "color": "red"
+  },
+  {
+   "path": "video/right_to_left_5.mp4",
+   "motion": "right to left",
+   "shape": "triangle",
+   "color": "yellow"
+  },
+  {
+   "path": "video/right_to_left_6.mp4",
+   "motion": "right to left",
+   "shape": "star",
+   "color": "green"
+  },
+  {
+   "path": "video/right_to_left_7.mp4",
+   "motion": "right to left",
+   "shape": "circle",
+   "color": "blue"
+  },
+  {
+   "path": "video/top_to_bottom_0.mp4",
+   "motion": "top to bottom",
+   "shape": "star",
+   "color": "blue"
+  },
+  {
+   "path": "video/top_to_bottom_1.mp4",
+   "motion": "top to bottom",
+   "shape": "circle",
+   "color": "yellow"
+  },
+  {
+   "path": "video/top_to_bottom_2.mp4",
+   "motion": "top to bottom",
+   "shape": "square",
+   "color": "red"
+  },
+  {
+   "path": "video/top_to_bottom_3.mp4",
+   "motion": "top to bottom",
+   "shape": "star",
+   "color": "blue"
+  },
+  {
+   "path": "video/top_to_bottom_4.mp4",
+   "motion": "top to bottom",
+   "shape": "triangle",
+   "color": "yellow"
+  },
+  {
+   "path": "video/top_to_bottom_5.mp4",
+   "motion": "top to bottom",
+   "shape": "triangle",
+   "color": "blue"
+  },
+  {
+   "path": "video/top_to_bottom_6.mp4",
+   "motion": "top to bottom",
+   "shape": "circle",
+   "color": "green"
+  },
+  {
+   "path": "video/top_to_bottom_7.mp4",
+   "motion": "top to bottom",
+   "shape": "triangle",
+   "color": "green"
+  },
+  {
+   "path": "video/bottom_to_top_0.mp4",
+   "motion": "bottom to top",
+   "shape": "circle",
+   "color": "blue"
+  },
+  {
+   "path": "video/bottom_to_top_1.mp4",
+   "motion": "bottom to top",
+   "shape": "circle",
+   "color": "green"
+  },
+  {
+   "path": "video/bottom_to_top_2.mp4",
+   "motion": "bottom to top",
+   "shape": "square",
+   "color": "red"
+  },
+  {
+   "path": "video/bottom_to_top_3.mp4",
+   "motion": "bottom to top",
+   "shape": "star",
+   "color": "red"
+  },
+  {
+   "path": "video/bottom_to_top_4.mp4",
+   "motion": "bottom to top",
+   "shape": "triangle",
+   "color": "blue"
+  },
+  {
+   "path": "video/bottom_to_top_5.mp4",
+   "motion": "bottom to top",
+   "shape": "square",
+   "color": "red"
+  },
+  {
+   "path": "video/bottom_to_top_6.mp4",
+   "motion": "bottom to top",
+   "shape": "triangle",
+   "color": "green"
+  },
+  {
+   "path": "video/bottom_to_top_7.mp4",
+   "motion": "bottom to top",
+   "shape": "square",
+   "color": "yellow"
+  },
+  {
+   "path": "video/growing_0.mp4",
+   "motion": "growing",
+   "shape": "triangle",
+   "color": "green"
+  },
+  {
+   "path": "video/growing_1.mp4",
+   "motion": "growing",
+   "shape": "triangle",
+   "color": "green"
+  },
+  {
+   "path": "video/growing_2.mp4",
+   "motion": "growing",
+   "shape": "square",
+   "color": "yellow"
+  },
+  {
+   "path": "video/growing_3.mp4",
+   "motion": "growing",
+   "shape": "triangle",
+   "color": "yellow"
+  },
+  {
+   "path": "video/growing_4.mp4",
+   "motion": "growing",
+   "shape": "star",
+   "color": "green"
+  },
+  {
+   "path": "video/growing_5.mp4",
+   "motion": "growing",
+   "shape": "square",
+   "color": "yellow"
+  },
+  {
+   "path": "video/growing_6.mp4",
+   "motion": "growing",
+   "shape": "star",
+   "color": "blue"
+  },
+  {
+   "path": "video/growing_7.mp4",
+   "motion": "growing",
+   "shape": "triangle",
+   "color": "red"
+  },
+  {
+   "path": "video/shrinking_0.mp4",
+   "motion": "shrinking",
+   "shape": "triangle",
+   "color": "yellow"
+  },
+  {
+   "path": "video/shrinking_1.mp4",
+   "motion": "shrinking",
+   "shape": "triangle",
+   "color": "blue"
+  },
+  {
+   "path": "video/shrinking_2.mp4",
+   "motion": "shrinking",
+   "shape": "circle",
+   "color": "yellow"
+  },
+  {
+   "path": "video/shrinking_3.mp4",
+   "motion": "shrinking",
+   "shape": "triangle",
+   "color": "yellow"
+  },
+  {
+   "path": "video/shrinking_4.mp4",
+   "motion": "shrinking",
+   "shape": "triangle",
+   "color": "blue"
+  },
+  {
+   "path": "video/shrinking_5.mp4",
+   "motion": "shrinking",
+   "shape": "star",
+   "color": "blue"
+  },
+  {
+   "path": "video/shrinking_6.mp4",
+   "motion": "shrinking",
+   "shape": "star",
+   "color": "blue"
+  },
+  {
+   "path": "video/shrinking_7.mp4",
+   "motion": "shrinking",
+   "shape": "square",
+   "color": "green"
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+.venv/
+data/real/
+results/embeddings/
+__pycache__/
+results/*.log

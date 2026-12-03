@@ -1,0 +1,845 @@
+{
+ "suite": "binding",
+ "items": [
+  {
+   "path": "binding/pair00_0.png",
+   "pair": 0,
+   "objects": [
+    [
+     "blue",
+     "star"
+    ],
+    [
+     "black",
+     "hexagon"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair00_1.png",
+   "pair": 0,
+   "objects": [
+    [
+     "black",
+     "star"
+    ],
+    [
+     "blue",
+     "hexagon"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair01_0.png",
+   "pair": 1,
+   "objects": [
+    [
+     "black",
+     "star"
+    ],
+    [
+     "orange",
+     "square"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair01_1.png",
+   "pair": 1,
+   "objects": [
+    [
+     "orange",
+     "star"
+    ],
+    [
+     "black",
+     "square"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair02_0.png",
+   "pair": 2,
+   "objects": [
+    [
+     "red",
+     "cross"
+    ],
+    [
+     "purple",
+     "heart"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair02_1.png",
+   "pair": 2,
+   "objects": [
+    [
+     "purple",
+     "cross"
+    ],
+    [
+     "red",
+     "heart"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair03_0.png",
+   "pair": 3,
+   "objects": [
+    [
+     "pink",
+     "hexagon"
+    ],
+    [
+     "purple",
+     "star"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair03_1.png",
+   "pair": 3,
+   "objects": [
+    [
+     "purple",
+     "hexagon"
+    ],
+    [
+     "pink",
+     "star"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair04_0.png",
+   "pair": 4,
+   "objects": [
+    [
+     "pink",
+     "star"
+    ],
+    [
+     "black",
+     "triangle"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair04_1.png",
+   "pair": 4,
+   "objects": [
+    [
+     "black",
+     "star"
+    ],
+    [
+     "pink",
+     "triangle"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair05_0.png",
+   "pair": 5,
+   "objects": [
+    [
+     "orange",
+     "circle"
+    ],
+    [
+     "black",
+     "cross"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair05_1.png",
+   "pair": 5,
+   "objects": [
+    [
+     "black",
+     "circle"
+    ],
+    [
+     "orange",
+     "cross"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair06_0.png",
+   "pair": 6,
+   "objects": [
+    [
+     "black",
+     "square"
+    ],
+    [
+     "pink",
+     "circle"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair06_1.png",
+   "pair": 6,
+   "objects": [
+    [
+     "pink",
+     "square"
+    ],
+    [
+     "black",
+     "circle"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair07_0.png",
+   "pair": 7,
+   "objects": [
+    [
+     "green",
+     "cross"
+    ],
+    [
+     "red",
+     "crescent"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair07_1.png",
+   "pair": 7,
+   "objects": [
+    [
+     "red",
+     "cross"
+    ],
+    [
+     "green",
+     "crescent"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair08_0.png",
+   "pair": 8,
+   "objects": [
+    [
+     "green",
+     "circle"
+    ],
+    [
+     "orange",
+     "crescent"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair08_1.png",
+   "pair": 8,
+   "objects": [
+    [
+     "orange",
+     "circle"
+    ],
+    [
+     "green",
+     "crescent"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair09_0.png",
+   "pair": 9,
+   "objects": [
+    [
+     "purple",
+     "heart"
+    ],
+    [
+     "green",
+     "triangle"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair09_1.png",
+   "pair": 9,
+   "objects": [
+    [
+     "green",
+     "heart"
+    ],
+    [
+     "purple",
+     "triangle"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair10_0.png",
+   "pair": 10,
+   "objects": [
+    [
+     "yellow",
+     "hexagon"
+    ],
+    [
+     "blue",
+     "star"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair10_1.png",
+   "pair": 10,
+   "objects": [
+    [
+     "blue",
+     "hexagon"
+    ],
+    [
+     "yellow",
+     "star"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair11_0.png",
+   "pair": 11,
+   "objects": [
+    [
+     "green",
+     "triangle"
+    ],
+    [
+     "red",
+     "circle"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair11_1.png",
+   "pair": 11,
+   "objects": [
+    [
+     "red",
+     "triangle"
+    ],
+    [
+     "green",
+     "circle"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair12_0.png",
+   "pair": 12,
+   "objects": [
+    [
+     "green",
+     "triangle"
+    ],
+    [
+     "blue",
+     "crescent"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair12_1.png",
+   "pair": 12,
+   "objects": [
+    [
+     "blue",
+     "triangle"
+    ],
+    [
+     "green",
+     "crescent"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair13_0.png",
+   "pair": 13,
+   "objects": [
+    [
+     "green",
+     "cross"
+    ],
+    [
+     "purple",
+     "heart"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair13_1.png",
+   "pair": 13,
+   "objects": [
+    [
+     "purple",
+     "cross"
+    ],
+    [
+     "green",
+     "heart"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair14_0.png",
+   "pair": 14,
+   "objects": [
+    [
+     "green",
+     "square"
+    ],
+    [
+     "purple",
+     "hexagon"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair14_1.png",
+   "pair": 14,
+   "objects": [
+    [
+     "purple",
+     "square"
+    ],
+    [
+     "green",
+     "hexagon"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair15_0.png",
+   "pair": 15,
+   "objects": [
+    [
+     "orange",
+     "hexagon"
+    ],
+    [
+     "pink",
+     "crescent"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair15_1.png",
+   "pair": 15,
+   "objects": [
+    [
+     "pink",
+     "hexagon"
+    ],
+    [
+     "orange",
+     "crescent"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair16_0.png",
+   "pair": 16,
+   "objects": [
+    [
+     "red",
+     "square"
+    ],
+    [
+     "orange",
+     "hexagon"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair16_1.png",
+   "pair": 16,
+   "objects": [
+    [
+     "orange",
+     "square"
+    ],
+    [
+     "red",
+     "hexagon"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair17_0.png",
+   "pair": 17,
+   "objects": [
+    [
+     "pink",
+     "crescent"
+    ],
+    [
+     "blue",
+     "hexagon"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair17_1.png",
+   "pair": 17,
+   "objects": [
+    [
+     "blue",
+     "crescent"
+    ],
+    [
+     "pink",
+     "hexagon"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair18_0.png",
+   "pair": 18,
+   "objects": [
+    [
+     "black",
+     "triangle"
+    ],
+    [
+     "green",
+     "star"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair18_1.png",
+   "pair": 18,
+   "objects": [
+    [
+     "green",
+     "triangle"
+    ],
+    [
+     "black",
+     "star"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair19_0.png",
+   "pair": 19,
+   "objects": [
+    [
+     "blue",
+     "crescent"
+    ],
+    [
+     "green",
+     "hexagon"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair19_1.png",
+   "pair": 19,
+   "objects": [
+    [
+     "green",
+     "crescent"
+    ],
+    [
+     "blue",
+     "hexagon"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair20_0.png",
+   "pair": 20,
+   "objects": [
+    [
+     "pink",
+     "hexagon"
+    ],
+    [
+     "orange",
+     "heart"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair20_1.png",
+   "pair": 20,
+   "objects": [
+    [
+     "orange",
+     "hexagon"
+    ],
+    [
+     "pink",
+     "heart"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair21_0.png",
+   "pair": 21,
+   "objects": [
+    [
+     "green",
+     "circle"
+    ],
+    [
+     "pink",
+     "star"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair21_1.png",
+   "pair": 21,
+   "objects": [
+    [
+     "pink",
+     "circle"
+    ],
+    [
+     "green",
+     "star"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair22_0.png",
+   "pair": 22,
+   "objects": [
+    [
+     "orange",
+     "square"
+    ],
+    [
+     "green",
+     "crescent"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair22_1.png",
+   "pair": 22,
+   "objects": [
+    [
+     "green",
+     "square"
+    ],
+    [
+     "orange",
+     "crescent"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair23_0.png",
+   "pair": 23,
+   "objects": [
+    [
+     "red",
+     "hexagon"
+    ],
+    [
+     "blue",
+     "square"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair23_1.png",
+   "pair": 23,
+   "objects": [
+    [
+     "blue",
+     "hexagon"
+    ],
+    [
+     "red",
+     "square"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair24_0.png",
+   "pair": 24,
+   "objects": [
+    [
+     "purple",
+     "hexagon"
+    ],
+    [
+     "yellow",
+     "circle"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair24_1.png",
+   "pair": 24,
+   "objects": [
+    [
+     "yellow",
+     "hexagon"
+    ],
+    [
+     "purple",
+     "circle"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair25_0.png",
+   "pair": 25,
+   "objects": [
+    [
+     "purple",
+     "cross"
+    ],
+    [
+     "red",
+     "square"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair25_1.png",
+   "pair": 25,
+   "objects": [
+    [
+     "red",
+     "cross"
+    ],
+    [
+     "purple",
+     "square"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair26_0.png",
+   "pair": 26,
+   "objects": [
+    [
+     "purple",
+     "hexagon"
+    ],
+    [
+     "black",
+     "circle"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair26_1.png",
+   "pair": 26,
+   "objects": [
+    [
+     "black",
+     "hexagon"
+    ],
+    [
+     "purple",
+     "circle"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair27_0.png",
+   "pair": 27,
+   "objects": [
+    [
+     "blue",
+     "triangle"
+    ],
+    [
+     "green",
+     "heart"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair27_1.png",
+   "pair": 27,
+   "objects": [
+    [
+     "green",
+     "triangle"
+    ],
+    [
+     "blue",
+     "heart"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair28_0.png",
+   "pair": 28,
+   "objects": [
+    [
+     "orange",
+     "cross"
+    ],
+    [
+     "purple",
+     "hexagon"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair28_1.png",
+   "pair": 28,
+   "objects": [
+    [
+     "purple",
+     "cross"
+    ],
+    [
+     "orange",
+     "hexagon"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair29_0.png",
+   "pair": 29,
+   "objects": [
+    [
+     "green",
+     "cross"
+    ],
+    [
+     "blue",
+     "triangle"
+    ]
+   ]
+  },
+  {
+   "path": "binding/pair29_1.png",
+   "pair": 29,
+   "objects": [
+    [
+     "blue",
+     "cross"
+    ],
+    [
+     "green",
+     "triangle"
+    ]
+   ]
+  }
+ ]
+}

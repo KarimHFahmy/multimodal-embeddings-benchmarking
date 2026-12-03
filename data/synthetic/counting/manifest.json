@@ -1,0 +1,437 @@
+{
+ "suite": "counting",
+ "items": [
+  {
+   "path": "counting/1_triangle_green_0.png",
+   "count": 1,
+   "shape": "triangle",
+   "color": "green"
+  },
+  {
+   "path": "counting/1_cross_pink_1.png",
+   "count": 1,
+   "shape": "cross",
+   "color": "pink"
+  },
+  {
+   "path": "counting/1_circle_red_2.png",
+   "count": 1,
+   "shape": "circle",
+   "color": "red"
+  },
+  {
+   "path": "counting/1_star_purple_3.png",
+   "count": 1,
+   "shape": "star",
+   "color": "purple"
+  },
+  {
+   "path": "counting/1_square_blue_4.png",
+   "count": 1,
+   "shape": "square",
+   "color": "blue"
+  },
+  {
+   "path": "counting/1_crescent_pink_5.png",
+   "count": 1,
+   "shape": "crescent",
+   "color": "pink"
+  },
+  {
+   "path": "counting/1_heart_green_6.png",
+   "count": 1,
+   "shape": "heart",
+   "color": "green"
+  },
+  {
+   "path": "counting/1_circle_orange_7.png",
+   "count": 1,
+   "shape": "circle",
+   "color": "orange"
+  },
+  {
+   "path": "counting/1_star_pink_8.png",
+   "count": 1,
+   "shape": "star",
+   "color": "pink"
+  },
+  {
+   "path": "counting/1_star_pink_9.png",
+   "count": 1,
+   "shape": "star",
+   "color": "pink"
+  },
+  {
+   "path": "counting/1_crescent_purple_10.png",
+   "count": 1,
+   "shape": "crescent",
+   "color": "purple"
+  },
+  {
+   "path": "counting/1_triangle_blue_11.png",
+   "count": 1,
+   "shape": "triangle",
+   "color": "blue"
+  },
+  {
+   "path": "counting/2_circle_orange_0.png",
+   "count": 2,
+   "shape": "circle",
+   "color": "orange"
+  },
+  {
+   "path": "counting/2_hexagon_orange_1.png",
+   "count": 2,
+   "shape": "hexagon",
+   "color": "orange"
+  },
+  {
+   "path": "counting/2_star_pink_2.png",
+   "count": 2,
+   "shape": "star",
+   "color": "pink"
+  },
+  {
+   "path": "counting/2_star_black_3.png",
+   "count": 2,
+   "shape": "star",
+   "color": "black"
+  },
+  {
+   "path": "counting/2_star_red_4.png",
+   "count": 2,
+   "shape": "star",
+   "color": "red"
+  },
+  {
+   "path": "counting/2_star_black_5.png",
+   "count": 2,
+   "shape": "star",
+   "color": "black"
+  },
+  {
+   "path": "counting/2_crescent_green_6.png",
+   "count": 2,
+   "shape": "crescent",
+   "color": "green"
+  },
+  {
+   "path": "counting/2_triangle_purple_7.png",
+   "count": 2,
+   "shape": "triangle",
+   "color": "purple"
+  },
+  {
+   "path": "counting/2_star_green_8.png",
+   "count": 2,
+   "shape": "star",
+   "color": "green"
+  },
+  {
+   "path": "counting/2_heart_purple_9.png",
+   "count": 2,
+   "shape": "heart",
+   "color": "purple"
+  },
+  {
+   "path": "counting/2_triangle_blue_10.png",
+   "count": 2,
+   "shape": "triangle",
+   "color": "blue"
+  },
+  {
+   "path": "counting/2_square_black_11.png",
+   "count": 2,
+   "shape": "square",
+   "color": "black"
+  },
+  {
+   "path": "counting/3_cross_blue_0.png",
+   "count": 3,
+   "shape": "cross",
+   "color": "blue"
+  },
+  {
+   "path": "counting/3_star_purple_1.png",
+   "count": 3,
+   "shape": "star",
+   "color": "purple"
+  },
+  {
+   "path": "counting/3_hexagon_yellow_2.png",
+   "count": 3,
+   "shape": "hexagon",
+   "color": "yellow"
+  },
+  {
+   "path": "counting/3_star_pink_3.png",
+   "count": 3,
+   "shape": "star",
+   "color": "pink"
+  },
+  {
+   "path": "counting/3_cross_green_4.png",
+   "count": 3,
+   "shape": "cross",
+   "color": "green"
+  },
+  {
+   "path": "counting/3_triangle_blue_5.png",
+   "count": 3,
+   "shape": "triangle",
+   "color": "blue"
+  },
+  {
+   "path": "counting/3_circle_purple_6.png",
+   "count": 3,
+   "shape": "circle",
+   "color": "purple"
+  },
+  {
+   "path": "counting/3_hexagon_black_7.png",
+   "count": 3,
+   "shape": "hexagon",
+   "color": "black"
+  },
+  {
+   "path": "counting/3_triangle_blue_8.png",
+   "count": 3,
+   "shape": "triangle",
+   "color": "blue"
+  },
+  {
+   "path": "counting/3_star_yellow_9.png",
+   "count": 3,
+   "shape": "star",
+   "color": "yellow"
+  },
+  {
+   "path": "counting/3_star_orange_10.png",
+   "count": 3,
+   "shape": "star",
+   "color": "orange"
+  },
+  {
+   "path": "counting/3_circle_black_11.png",
+   "count": 3,
+   "shape": "circle",
+   "color": "black"
+  },
+  {
+   "path": "counting/4_square_black_0.png",
+   "count": 4,
+   "shape": "square",
+   "color": "black"
+  },
+  {
+   "path": "counting/4_cross_red_1.png",
+   "count": 4,
+   "shape": "cross",
+   "color": "red"
+  },
+  {
+   "path": "counting/4_crescent_pink_2.png",
+   "count": 4,
+   "shape": "crescent",
+   "color": "pink"
+  },
+  {
+   "path": "counting/4_triangle_green_3.png",
+   "count": 4,
+   "shape": "triangle",
+   "color": "green"
+  },
+  {
+   "path": "counting/4_circle_orange_4.png",
+   "count": 4,
+   "shape": "circle",
+   "color": "orange"
+  },
+  {
+   "path": "counting/4_square_black_5.png",
+   "count": 4,
+   "shape": "square",
+   "color": "black"
+  },
+  {
+   "path": "counting/4_triangle_blue_6.png",
+   "count": 4,
+   "shape": "triangle",
+   "color": "blue"
+  },
+  {
+   "path": "counting/4_circle_blue_7.png",
+   "count": 4,
+   "shape": "circle",
+   "color": "blue"
+  },
+  {
+   "path": "counting/4_star_orange_8.png",
+   "count": 4,
+   "shape": "star",
+   "color": "orange"
+  },
+  {
+   "path": "counting/4_circle_yellow_9.png",
+   "count": 4,
+   "shape": "circle",
+   "color": "yellow"
+  },
+  {
+   "path": "counting/4_hexagon_black_10.png",
+   "count": 4,
+   "shape": "hexagon",
+   "color": "black"
+  },
+  {
+   "path": "counting/4_circle_red_11.png",
+   "count": 4,
+   "shape": "circle",
+   "color": "red"
+  },
+  {
+   "path": "counting/5_circle_orange_0.png",
+   "count": 5,
+   "shape": "circle",
+   "color": "orange"
+  },
+  {
+   "path": "counting/5_star_pink_1.png",
+   "count": 5,
+   "shape": "star",
+   "color": "pink"
+  },
+  {
+   "path": "counting/5_crescent_red_2.png",
+   "count": 5,
+   "shape": "crescent",
+   "color": "red"
+  },
+  {
+   "path": "counting/5_crescent_red_3.png",
+   "count": 5,
+   "shape": "crescent",
+   "color": "red"
+  },
+  {
+   "path": "counting/5_cross_green_4.png",
+   "count": 5,
+   "shape": "cross",
+   "color": "green"
+  },
+  {
+   "path": "counting/5_square_blue_5.png",
+   "count": 5,
+   "shape": "square",
+   "color": "blue"
+  },
+  {
+   "path": "counting/5_heart_yellow_6.png",
+   "count": 5,
+   "shape": "heart",
+   "color": "yellow"
+  },
+  {
+   "path": "counting/5_circle_green_7.png",
+   "count": 5,
+   "shape": "circle",
+   "color": "green"
+  },
+  {
+   "path": "counting/5_hexagon_red_8.png",
+   "count": 5,
+   "shape": "hexagon",
+   "color": "red"
+  },
+  {
+   "path": "counting/5_hexagon_purple_9.png",
+   "count": 5,
+   "shape": "hexagon",
+   "color": "purple"
+  },
+  {
+   "path": "counting/5_square_orange_10.png",
+   "count": 5,
+   "shape": "square",
+   "color": "orange"
+  },
+  {
+   "path": "counting/5_square_pink_11.png",
+   "count": 5,
+   "shape": "square",
+   "color": "pink"
+  },
+  {
+   "path": "counting/6_hexagon_red_0.png",
+   "count": 6,
+   "shape": "hexagon",
+   "color": "red"
+  },
+  {
+   "path": "counting/6_star_orange_1.png",
+   "count": 6,
+   "shape": "star",
+   "color": "orange"
+  },
+  {
+   "path": "counting/6_square_orange_2.png",
+   "count": 6,
+   "shape": "square",
+   "color": "orange"
+  },
+  {
+   "path": "counting/6_triangle_orange_3.png",
+   "count": 6,
+   "shape": "triangle",
+   "color": "orange"
+  },
+  {
+   "path": "counting/6_circle_orange_4.png",
+   "count": 6,
+   "shape": "circle",
+   "color": "orange"
+  },
+  {
+   "path": "counting/6_triangle_pink_5.png",
+   "count": 6,
+   "shape": "triangle",
+   "color": "pink"
+  },
+  {
+   "path": "counting/6_heart_black_6.png",
+   "count": 6,
+   "shape": "heart",
+   "color": "black"
+  },
+  {
+   "path": "counting/6_heart_green_7.png",
+   "count": 6,
+   "shape": "heart",
+   "color": "green"
+  },
+  {
+   "path": "counting/6_crescent_yellow_8.png",
+   "count": 6,
+   "shape": "crescent",
+   "color": "yellow"
+  },
+  {
+   "path": "counting/6_square_orange_9.png",
+   "count": 6,
+   "shape": "square",
+   "color": "orange"
+  },
+  {
+   "path": "counting/6_cross_black_10.png",
+   "count": 6,
+   "shape": "cross",
+   "color": "black"
+  },
+  {
+   "path": "counting/6_square_purple_11.png",
+   "count": 6,
+   "shape": "square",
+   "color": "purple"
+  }
+ ]
+}

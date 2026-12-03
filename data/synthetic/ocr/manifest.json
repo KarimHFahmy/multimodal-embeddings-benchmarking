@@ -1,0 +1,205 @@
+{
+ "suite": "ocr",
+ "items": [
+  {
+   "path": "ocr/00_coffee.png",
+   "word": "coffee"
+  },
+  {
+   "path": "ocr/01_danger.png",
+   "word": "danger"
+  },
+  {
+   "path": "ocr/02_welcome.png",
+   "word": "welcome"
+  },
+  {
+   "path": "ocr/03_exit.png",
+   "word": "exit"
+  },
+  {
+   "path": "ocr/04_pizza.png",
+   "word": "pizza"
+  },
+  {
+   "path": "ocr/05_hotel.png",
+   "word": "hotel"
+  },
+  {
+   "path": "ocr/06_library.png",
+   "word": "library"
+  },
+  {
+   "path": "ocr/07_bakery.png",
+   "word": "bakery"
+  },
+  {
+   "path": "ocr/08_pharmacy.png",
+   "word": "pharmacy"
+  },
+  {
+   "path": "ocr/09_parking.png",
+   "word": "parking"
+  },
+  {
+   "path": "ocr/10_museum.png",
+   "word": "museum"
+  },
+  {
+   "path": "ocr/11_garden.png",
+   "word": "garden"
+  },
+  {
+   "path": "ocr/12_station.png",
+   "word": "station"
+  },
+  {
+   "path": "ocr/13_airport.png",
+   "word": "airport"
+  },
+  {
+   "path": "ocr/14_harbor.png",
+   "word": "harbor"
+  },
+  {
+   "path": "ocr/15_theater.png",
+   "word": "theater"
+  },
+  {
+   "path": "ocr/16_bicycle.png",
+   "word": "bicycle"
+  },
+  {
+   "path": "ocr/17_mountain.png",
+   "word": "mountain"
+  },
+  {
+   "path": "ocr/18_ocean.png",
+   "word": "ocean"
+  },
+  {
+   "path": "ocr/19_forest.png",
+   "word": "forest"
+  },
+  {
+   "path": "ocr/20_winter.png",
+   "word": "winter"
+  },
+  {
+   "path": "ocr/21_summer.png",
+   "word": "summer"
+  },
+  {
+   "path": "ocr/22_music.png",
+   "word": "music"
+  },
+  {
+   "path": "ocr/23_school.png",
+   "word": "school"
+  },
+  {
+   "path": "ocr/24_hospital.png",
+   "word": "hospital"
+  },
+  {
+   "path": "ocr/25_market.png",
+   "word": "market"
+  },
+  {
+   "path": "ocr/26_bridge.png",
+   "word": "bridge"
+  },
+  {
+   "path": "ocr/27_castle.png",
+   "word": "castle"
+  },
+  {
+   "path": "ocr/28_candle.png",
+   "word": "candle"
+  },
+  {
+   "path": "ocr/29_rocket.png",
+   "word": "rocket"
+  },
+  {
+   "path": "ocr/30_silver.png",
+   "word": "silver"
+  },
+  {
+   "path": "ocr/31_orange.png",
+   "word": "orange"
+  },
+  {
+   "path": "ocr/32_thunder.png",
+   "word": "thunder"
+  },
+  {
+   "path": "ocr/33_planet.png",
+   "word": "planet"
+  },
+  {
+   "path": "ocr/34_dragon.png",
+   "word": "dragon"
+  },
+  {
+   "path": "ocr/35_violin.png",
+   "word": "violin"
+  },
+  {
+   "path": "ocr/36_tomato.png",
+   "word": "tomato"
+  },
+  {
+   "path": "ocr/37_pencil.png",
+   "word": "pencil"
+  },
+  {
+   "path": "ocr/38_window.png",
+   "word": "window"
+  },
+  {
+   "path": "ocr/39_rabbit.png",
+   "word": "rabbit"
+  },
+  {
+   "path": "ocr/40_closed.png",
+   "word": "closed"
+  },
+  {
+   "path": "ocr/41_open.png",
+   "word": "open"
+  },
+  {
+   "path": "ocr/42_sale.png",
+   "word": "sale"
+  },
+  {
+   "path": "ocr/43_stop.png",
+   "word": "stop"
+  },
+  {
+   "path": "ocr/44_push.png",
+   "word": "push"
+  },
+  {
+   "path": "ocr/45_pull.png",
+   "word": "pull"
+  },
+  {
+   "path": "ocr/46_quiet.png",
+   "word": "quiet"
+  },
+  {
+   "path": "ocr/47_fresh.png",
+   "word": "fresh"
+  },
+  {
+   "path": "ocr/48_free.png",
+   "word": "free"
+  },
+  {
+   "path": "ocr/49_police.png",
+   "word": "police"
+  }
+ ]
+}
