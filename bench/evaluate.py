@@ -289,7 +289,7 @@ def charts(main, eff):
         return
     fig, ax = plt.subplots(figsize=(10, 0.55 * len(rows) + 1.4), dpi=150)
     y = np.arange(len(rows))[::-1]
-    h = 0.34
+    h = 0.28
     for k, (m, col) in enumerate([("gemma", BLUE), ("clipstral", ORANGE)]):
         vals = [get(main[m][s], p) for _, s, p in rows]
         v = [x["value"] for x in vals]
